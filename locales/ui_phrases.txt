@@ -1,0 +1,482 @@
+# UI phrase table: <zh-TW source>¦<English>¦<日本語>
+# Applied by src/ui/theme.rs `localize_ui_str` AFTER the text is formatted, longest source phrase first.
+# Keep every source phrase exactly as it appears in the code (placeholders `{}` split a string into phrases).
+# To add a language: add a column here, a `Language` variant in src/i18n.rs and an arm in theme.rs.
+廠¦¦
+硼¦boron¦ホウ素
+磷¦phosphorus¦リン
+篇¦¦
+鈉¦sodium¦ナトリウム
+鈣¦calcium¦カルシウム
+鈰¦cerium¦セリウム
+鉀¦potassium¦カリウム
+銻¦antimony¦アンチモン
+鋁¦aluminum¦アルミニウム
+鋇¦barium¦バリウム
+鋰¦lithium¦リチウム
+鍶¦strontium¦ストロンチウム
+鎂¦magnesium¦マグネシウム
+代號¦ID¦ID
+刪除¦Delete¦削除
+基準¦Reference¦基準
+廠牌¦Brand code¦ブランドコード
+操作¦Actions¦操作
+澄清¦Fining¦清澄
+硼砂¦Borax¦ホウ砂
+管理¦Manage¦管理
+芒硝¦Glauber's salt¦芒硝
+退火¦Anneal¦徐冷
+黏度¦Viscosity¦粘度
+氧化物¦Oxide¦酸化物
+氧化硼¦boron oxide¦酸化ホウ素
+氧化鈣¦calcium oxide¦酸化カルシウム
+氧化鋇¦barium oxide¦酸化バリウム
+氧化鍶¦strontium oxide¦酸化ストロンチウム
+氧化鎂¦magnesium oxide¦酸化マグネシウム
+消石灰¦slaked lime¦消石灰
+無水硼¦anhydrous boron¦無水ホウ素
+生石灰¦quicklime¦生石灰
+白云石¦dolomite¦ドロマイト
+白雲石¦Dolomite¦ドロマイト
+硝酸鈉¦sodium nitrate¦硝酸ナトリウム
+硝酸鈣¦calcium nitrate¦硝酸カルシウム
+硝酸鉀¦potassium nitrate¦硝酸カリウム
+硝酸鋇¦barium nitrate¦硝酸バリウム
+硝酸鋰¦lithium nitrate¦硝酸リチウム
+硝酸鍶¦strontium nitrate¦硝酸ストロンチウム
+硝酸鎂¦magnesium nitrate¦硝酸マグネシウム
+硫酸鈉¦sodium sulfate¦硫酸ナトリウム
+硫酸鋇¦barium sulfate¦硫酸バリウム
+磷酸鋁¦aluminum phosphate¦リン酸アルミニウム
+重晶石¦barite¦重晶石
+鋰輝石¦Spodumene¦リシア輝石
+锂辉石¦Spodumene¦リシア輝石
+高岭土¦Kaolin¦カオリン
+高嶺土¦Kaolin¦カオリン
+偏磷酸鋁¦aluminum metaphosphate¦メタリン酸アルミニウム
+氫氧化鈣¦calcium hydroxide¦水酸化カルシウム
+氫氧化鋁¦aluminum hydroxide¦水酸化アルミニウム
+氫氧化鎂¦magnesium hydroxide¦水酸化マグネシウム
+五氧化二磷¦phosphorus pentoxide¦五酸化二リン
+全部 (¦All (¦すべて (
+切換曲線¦Switch curve¦曲線切替
+切換載入¦Activate¦切替読込
+化為整數¦Round to integers¦整数化
+密度 ρ¦Density ρ¦密度 ρ
+已匯出至¦Exported to¦エクスポート先:
+組候選（¦candidates (¦件の候補（
+繪製此軸¦Plot this axis¦この軸を描画
+達標狀態¦Target status¦達成状況
+配方代號¦Formula ID¦配合ID
+配方摘要¦Formula summary¦配合サマリー
+鍶/鋇源¦Sr/Ba source¦Sr/Ba 原料
+鎂/鈣源¦Mg/Ca source¦Mg/Ca 原料
+高風險:¦High risk:¦高リスク:
+AI 協作¦AI hub¦AI連携
+X 欄位：¦X column: ¦X 列：
+Y 欄位：¦Y column: ¦Y 列：
+· 到期:¦· Expires:¦· 満了:
+· 總和：¦· Sum: ¦· 合計：
+弱模型¦weak model¦低精度モデル
+刪除失敗:¦Delete failed:¦削除に失敗:
+取消並回滾¦Cancel and roll back¦キャンセルしてロールバック
+多重規避:¦Clear:¦複数回避:
+安全規避:¦Safe harbors:¦安全回避:
+專利已入庫¦Patent stored¦特許を登録しました
+已刪除專利¦Deleted patent¦特許を削除:
+微調失敗:¦Tuning failed:¦微調整に失敗:
+格式提示:¦Format hint:¦書式ヒント:
+物性規避:¦Property escape:¦物性回避:
+目標範本：¦Target template: ¦目標テンプレート：
+載入資料表¦Load table¦テーブル読込
+鈉/澄清劑¦Na / fining agent¦Na / 清澄剤
+集成預測值¦Ensemble¦アンサンブル予測
+目標玻璃液規模：¦Melt scale: ¦ガラス融液規模：
+資料庫欄位散佈圖¦Database column scatter¦DB列の散布図
+鈣源 (CaO)¦Ca source (CaO)¦Ca 原料 (CaO)
+鋇源 (BaO)¦Ba source (BaO)¦Ba 原料 (BaO)
+鋁源 (Al2O3)¦Al source (Al2O3)¦Al 原料 (Al2O3)
+硼源 (B2O3)¦B source (B2O3)¦B 原料 (B2O3)
+鹼金 (Li/Na)¦Alkali (Li/Na)¦アルカリ (Li/Na)
+B2O3 留存率：¦B2O3 retention: ¦B2O3 残存率：
+SQL 查詢完成：¦SQL query finished: ¦SQLクエリ完了：
+專利與實驗室配方庫¦Patent & lab formula library¦特許・実験室配合ライブラリ
+專利與模型管理中心¦Patent & model manager¦特許・モデル管理センター
+投料重量 (kg)¦Charge weight (kg)¦投入重量 (kg)
+比模數 E/ρ =¦Specific modulus E/ρ =¦比弾性率 E/ρ =
+比模數 E/ρ¦Specific modulus E/ρ¦比弾性率 E/ρ
+實測 E (GPa)¦Measured E (GPa)¦実測 E (GPa)
+實測 Ts (°C)¦Measured Ts (°C)¦実測 Ts (°C)
+實測 T_L (°C)¦Measured T_L (°C)¦実測 T_L (°C)
+實測 ρ (g/cm³)¦Measured ρ (g/cm³)¦実測 ρ (g/cm³)
+實測 CTE¦Measured CTE¦実測 CTE
+折合氧化物 (kg)¦Oxide equivalent (kg)¦酸化物換算 (kg)
+數據庫與配方並排比較¦Database & formula side-by-side comparison¦データベースと配合の並列比較
+數據庫與配方比較¦Database & formula comparison¦データベースと配合の比較
+請輸入有效玻璃配方¦Enter a valid glass formula¦有効なガラス配合を入力してください
+請先載入有效玻璃配方¦Load a valid glass formula first¦先に有効なガラス配合を読み込んでください
+📥 解析專利並入庫¦📥 Parse patent and store¦📥 特許を解析して登録
+☑ FTO 零高風險¦☑ FTO zero high-risk¦☑ FTO 高リスクなし
+☐ 不限 FTO¦☐ Any FTO¦☐ FTO 制限なし
+💾 儲存至資料庫¦💾 Save to database¦💾 データベースに保存
+💾 儲存/更新此配方¦💾 Save/update this formula¦💾 この配合を保存/更新
+🤖 已同步 AI (¦🤖 Synced AI (¦🤖 AI を同期しました (
+🤖 同步 AI¦🤖 Sync AI¦🤖 AI を同期
+🧠 訓練新模型並載入¦🧠 Train new model and load¦🧠 新モデルを訓練して読込
+🧠 新模型 [¦🧠 New model [¦🧠 新モデル [
+] 訓練完成！n=¦] trained! n=¦] 訓練完了！n=
+自訓玻璃物性模型 (¦Self-trained glass property model (¦自己訓練ガラス物性モデル (
+自訓玻璃物性模型 v1¦Self-trained glass property model v1¦自己訓練ガラス物性モデル v1
+自訓專利與實驗室配方模型¦Self-trained patent & lab formula model¦自己訓練 特許・実験室配合モデル
+SciGlass 無鹼基板庫¦SciGlass alkali-free substrates¦SciGlass 無アルカリ基板
+SciGlass 無鹼高模數¦SciGlass alkali-free high modulus¦SciGlass 無アルカリ高弾性率
+SciGlass 無鹼鋁硼矽基板模型¦SciGlass alkali-free aluminoborosilicate substrate model¦SciGlass 無アルカリアルミノホウケイ酸基板モデル
+SciGlass 全氧化物通用模型¦SciGlass all-oxide general model¦SciGlass 全酸化物汎用モデル
+SciGlass + 專利與實驗室聯合模型¦SciGlass + patent & lab joint model¦SciGlass + 特許・実験室 統合モデル
+SciGlass + 專利聯合訓練¦SciGlass + patent joint training¦SciGlass + 特許 統合訓練
+SciGlass 全庫 (58,499筆)¦SciGlass full set (58,499 records)¦SciGlass 全データ (58,499件)
+SciGlass 鋰鋁矽 (LAS)¦SciGlass lithium aluminosilicate (LAS)¦SciGlass リチウムアルミノシリケート (LAS)
+Engine 控制核心¦Engine control core¦エンジン制御コア
+硼砂 Na2B4O7¦Borax Na2B4O7¦ホウ砂 Na2B4O7
+內建集成 (v3.1)¦Built-in ensemble (v3.1)¦内蔵アンサンブル (v3.1)
+內建預訓練集成 (GBDT + MLP + Ridge)¦Built-in pre-trained ensemble (GBDT + MLP + Ridge)¦内蔵学習済みアンサンブル (GBDT + MLP + Ridge)
+內建參考配方¦Built-in reference formula¦内蔵参照配合
+原料來源與複合原料切換¦Raw-material sources & compound-material switch¦原料ソースと複合原料の切替
+密度 ρ vs 比模數¦Density ρ vs specific modulus¦密度 ρ 対 比弾性率
+密度 ρ (g/cm³)¦Density ρ (g/cm³)¦密度 ρ (g/cm³)
+密度 ρ =¦Density ρ =¦密度 ρ =
+已更新 AI 設定檔:¦AI config files updated:¦AI 設定ファイルを更新:
+已駁回 AI 提案 #¦Rejected AI proposal #¦AI 提案を却下 #
+待核准 AI 提案 (¦AI proposals awaiting approval (¦承認待ちの AI 提案 (
+敏感度 · 平均斜率：¦Sensitivity · mean slope: ¦感度 · 平均傾き：
+整數組成 (mol%)¦Integer composition (mol%)¦整数組成 (mol%)
+液相線溫度 (T_L)¦Liquidus temperature (T_L)¦液相温度 (T_L)
+熱膨脹係數 (CTE)¦Thermal expansion (CTE)¦熱膨張係数 (CTE)
+背景工作 (Jobs)¦Background jobs¦バックグラウンドジョブ
+（可 Undo 還原）¦ (can be undone)¦（元に戻せます）
+10項物性預測與結構指標¦10-property prediction & structure indices¦10物性予測と構造指標
+kg，B2O3 留存率：¦kg, B2O3 retention: ¦kg、B2O3 残存率：
+⚠ FTO 風險/觀察:¦⚠ FTO risk/watch:¦⚠ FTO リスク/要観察:
+⛔ 配方不含 Al2O3¦⛔ Formula has no Al2O3¦⛔ 配合に Al2O3 が含まれません
+⛔ 配方不含 B2O3，無需使用硼源¦⛔ Formula has no B2O3; no boron source needed¦⛔ 配合に B2O3 が無いためホウ素原料は不要です
+⛔ 配方不含 P2O5，無需使用磷源¦⛔ Formula has no P2O5; no phosphorus source needed¦⛔ 配合に P2O5 が無いためリン原料は不要です
+最低模數 E (GPa)¦Minimum modulus E (GPa)¦最小弾性率 E (GPa)
+楊氏模數 E (GPa)¦Young's modulus E (GPa)¦ヤング率 E (GPa)
+楊氏模數 E¦Young's modulus E¦ヤング率 E
+液相線 T_L (°C)¦Liquidus T_L (°C)¦液相線 T_L (°C)
+最低應變點 Ts (°C)¦Minimum strain point Ts (°C)¦最小ひずみ点 Ts (°C)
+最高 CTE (×10⁻⁷)¦Maximum CTE (×10⁻⁷)¦最大 CTE (×10⁻⁷)
+最高液相線 T_L (°C)¦Maximum liquidus T_L (°C)¦最大液相線 T_L (°C)
+🚀 篩選最佳整數候選配方¦🚀 Find best integer candidates¦🚀 最適な整数候補を検索
+FTO 高風險/觀察/邊界¦FTO high risk / watch / borderline¦FTO 高リスク/要観察/境界
+原料配料單 (Batch)¦Batch recipe¦原料配合表 (バッチ)
+尚未執行 FTO 專利掃描¦FTO patent scan not run yet¦FTO 特許スキャン未実行
+氣體灼減 LOI (kg)¦Loss on ignition LOI (kg)¦強熱減量 LOI (kg)
+液相線 T_L vs Ts¦Liquidus T_L vs Ts¦液相線 T_L 対 Ts
+預測模型管理與資料自訓中心¦Model manager & self-training center¦予測モデル管理・自己訓練センター
+IN-DOMAIN 訓練域內¦IN-DOMAIN¦IN-DOMAIN (学習域内)
+OUT-OF-DOMAIN 外推區¦OUT-OF-DOMAIN¦OUT-OF-DOMAIN (外挿域)
+SciGlass 無鹼基板庫¦SciGlass alkali-free substrates¦SciGlass 無アルカリ基板
+↪ 已重做變更 (rev #¦↪ Redid change (rev #¦↪ 変更をやり直しました (rev #
+● 逆向設計 PASS 候選¦● Inverse-design PASS candidates¦● 逆設計 PASS 候補
+✨ AI 微調 +2 GPa¦✨ AI tune +2 GPa¦✨ AI 微調整 +2 GPa
+✨ AI 微調完成（已驗證）：¦✨ AI tuning done (verified): ¦✨ AI 微調整完了（検証済み）：
+✨ AI 微調完成（⚠ 模型信心不足，僅供參考）：¦✨ AI tuning done (⚠ low model confidence, for reference only): ¦✨ AI 微調整完了（⚠ モデルの信頼度不足、参考値）：
+組達標且 FTO 零高風險）¦ meet targets with zero FTO high-risk)¦件が目標達成かつ FTO 高リスクなし）
+並排比較配方（最多 4 組）：¦Compare formulas side by side (max 4): ¦配合を並べて比較（最大4件）：
+即時協作稽核流 (Audit)¦Live collaboration audit log¦リアルタイム監査ログ
+專利號 (Patent ID)¦Patent ID¦特許番号 (Patent ID)
+應變點 (Strain Pt)¦Strain point (Ts)¦ひずみ点 (Strain Pt)
+應變點 Ts¦Strain point Ts¦ひずみ点 Ts
+應變點 T_strain (°C)¦Strain point T_strain (°C)¦ひずみ点 T_strain (°C)
+模型代號 (Model ID)¦Model ID¦モデルID
+物理性質 (Property)¦Physical property¦物理特性
+楊氏模數 (Young's E)¦Young's modulus (E)¦ヤング率 (E)
+樣本數與驗證精度 (CV R²)¦Samples & validation accuracy (CV R²)¦サンプル数と検証精度 (CV R²)
+檢視 patent_ranges¦View patent_ranges¦patent_ranges を表示
+檢視 composition_properties¦View composition_properties¦composition_properties を表示
+RO / Al2O3 (mol比)¦RO / Al2O3 (mol ratio)¦RO / Al2O3 (mol比)
+X 軸氧化物 (±4 mol%)：¦X-axis oxide (±4 mol%): ¦X 軸酸化物 (±4 mol%)：
+↩ 已撤銷上一步變更 (rev #¦↩ Undid last change (rev #¦↩ 直前の変更を取り消しました (rev #
+✓ FTO 零高風險 (Safe)¦✓ FTO zero high-risk (Safe)¦✓ FTO 高リスクなし (Safe)
+互動式玻璃物性與配方空間視覺化探索¦Interactive glass property & formula-space visualization¦対話型ガラス物性・配合空間の可視化
+氧化釔 Yttria (Y2O3)¦Yttria (Y2O3)¦酸化イットリウム Yttria (Y2O3)
+💾 已透過 Engine 儲存 [¦💾 Saved through Engine [¦💾 エンジン経由で保存しました [
+]（僅存實測值，可 Undo）¦] (measured values only; can be undone)¦]（実測値のみ。元に戻せます）
+]（僅存實測值，可 Undo）¦] (measured values only; can be undone)¦]（実測値のみ。元に戻せます）
+⚠ 所有氧化物與比例皆落入請求項範圍¦⚠ All oxides and ratios fall inside the claim ranges¦⚠ すべての酸化物と比率がクレーム範囲内です
+⛔ 配方未設計 Al2O3 (0%)，無法使用「偏磷酸鋁 Al(PO3)3」¦⛔ No Al2O3 (0%) in the formula; "Al(PO3)3" cannot be used¦⛔ 配合に Al2O3 (0%) が無く「Al(PO3)3」は使用できません
+多目標逆向設計與 FTO 安全區搜尋¦Multi-objective inverse design & FTO safe-zone search¦多目的逆設計と FTO 安全域探索
+專利文字 / 請求項擷取與入庫（內建¦Patent text / claim extraction & storage (built-in¦特許テキスト/クレーム抽出と登録（内蔵
+熱膨脹 CTE (×10⁻⁷/°C)¦Thermal expansion CTE (×10⁻⁷/°C)¦熱膨張 CTE (×10⁻⁷/°C)
+目前無待核准的 AI 寫入或刪除提案¦No AI write or delete proposals awaiting approval¦承認待ちの AI 書込・削除提案はありません
+篇專利 FTO 掃描 (風險/觀察:¦ patents FTO scan (risk/watch:¦件の特許 FTO スキャン (リスク/要観察:
+篇專利 FTO 風險指標（非法律意見）¦ patents FTO risk indicator (not legal advice)¦件の特許 FTO リスク指標（法的意見ではありません）
+解析之 Patent Claims 範圍¦Parsed claim ranges¦解析されたクレーム範囲
+全氧化物邊際斜率矩陣（以 SiO2 補償）¦All-oxide marginal slope matrix (balanced with SiO2)¦全酸化物の限界傾き行列（SiO2 で補償）
+比較項目 (Oxide / Property)¦Compare item (Oxide / Property)¦比較項目 (酸化物 / 物性)
+預測物性 (E / Ts / CTE / ρ)¦Predicted properties (E / Ts / CTE / ρ)¦予測物性 (E / Ts / CTE / ρ)
+子模型 (GBDT / MLP / Ridge)¦Sub-models (GBDT / MLP / Ridge)¦サブモデル (GBDT / MLP / Ridge)
+DuckDB 互動式 SQL 查詢與 CSV 匯出¦DuckDB interactive SQL query & CSV export¦DuckDB 対話型 SQL クエリと CSV エクスポート
+廠牌代稱: C / N / A / AS / H / WS¦Brand codes: C / N / A / AS / H / WS¦ブランドコード: C / N / A / AS / H / WS
+◆ 各廠基準 (C/N/A/AS/H)¦◆ Reference formulas by brand (C/N/A/AS/H)¦◆ ブランド別基準 (C/N/A/AS/H)
+高模數次世代 (E≥80, Ts≥715, CTE≤36)¦High-modulus next gen (E≥80, Ts≥715, CTE≤36)¦高弾性率次世代 (E≥80, Ts≥715, CTE≤36)
+a-Si 無鹼 (E≥73, Ts≥665, CTE≤34)¦a-Si alkali-free (E≥73, Ts≥665, CTE≤34)¦a-Si 無アルカリ (E≥73, Ts≥665, CTE≤34)
+LTPS 高應變 (E≥78, Ts≥705, CTE≤38)¦LTPS high strain (E≥78, Ts≥705, CTE≤38)¦LTPS 高ひずみ (E≥78, Ts≥705, CTE≤38)
+高模數配方排行¦High-modulus formula ranking¦高弾性率配合ランキング
+高純石英砂 Quartz (SiO2)¦Quartz sand (SiO2)¦高純度珪砂 Quartz (SiO2)
+二氧化鈦 Titania (TiO2)¦Titania (TiO2)¦二酸化チタン Titania (TiO2)
+氧化鋯 Zirconia (ZrO2)¦Zirconia (ZrO2)¦酸化ジルコニウム Zirconia (ZrO2)
+氧化鋅 Zinc Oxide (ZnO)¦Zinc Oxide (ZnO)¦酸化亜鉛 Zinc Oxide (ZnO)
+純鹼 Soda Ash (Na2CO3)¦Soda Ash (Na2CO3)¦ソーダ灰 Soda Ash (Na2CO3)
+碳酸鉀 Potash (K2CO3)¦Potash (K2CO3)¦炭酸カリウム Potash (K2CO3)
+硼酸 Boric Acid (H3BO3)¦Boric Acid (H3BO3)¦ホウ酸 Boric Acid (H3BO3)
+氧化鋇 Barium Oxide (BaO)¦Barium Oxide (BaO)¦酸化バリウム Barium Oxide (BaO)
+澄清劑氧化錫 Tin Oxide (SnO2)¦Fining agent: Tin Oxide (SnO2)¦清澄剤 酸化スズ Tin Oxide (SnO2)
+生石灰/氧化鈣 Quicklime (CaO)¦Quicklime (CaO)¦生石灰 Quicklime (CaO)
+氧化鉍 Bismuth Oxide (Bi2O3)¦Bismuth Oxide (Bi2O3)¦酸化ビスマス Bismuth Oxide (Bi2O3)
+氧化鍶 Strontium Oxide (SrO)¦Strontium Oxide (SrO)¦酸化ストロンチウム Strontium Oxide (SrO)
+石灰石/碳酸鈣 Limestone (CaCO3)¦Limestone (CaCO3)¦石灰石 Limestone (CaCO3)
+菱鎂礦/碳酸鎂 Magnesite (MgCO3)¦Magnesite (MgCO3)¦マグネサイト Magnesite (MgCO3)
+氧化鐵 Red Iron Oxide (Fe2O3)¦Red Iron Oxide (Fe2O3)¦酸化鉄 Red Iron Oxide (Fe2O3)
+澄清劑氧化鈰 Cerium Oxide (CeO2)¦Fining agent: Cerium Oxide (CeO2)¦清澄剤 酸化セリウム Cerium Oxide (CeO2)
+硝酸鈉 Sodium Nitrate (NaNO3)¦Sodium Nitrate (NaNO3)¦硝酸ナトリウム Sodium Nitrate (NaNO3)
+氧化鑭 Lanthanum Oxide (La2O3)¦Lanthanum Oxide (La2O3)¦酸化ランタン Lanthanum Oxide (La2O3)
+硝酸鋰 Lithium Nitrate (LiNO3)¦Lithium Nitrate (LiNO3)¦硝酸リチウム Lithium Nitrate (LiNO3)
+硝酸鉀 Potassium Nitrate (KNO3)¦Potassium Nitrate (KNO3)¦硝酸カリウム Potassium Nitrate (KNO3)
+碳酸鋇 Barium Carbonate (BaCO3)¦Barium Carbonate (BaCO3)¦炭酸バリウム Barium Carbonate (BaCO3)
+硝酸鋇 Barium Nitrate (Ba(NO3)2)¦Barium Nitrate (Ba(NO3)2)¦硝酸バリウム Barium Nitrate (Ba(NO3)2)
+輕燒氧化鎂 Calcined Magnesia (MgO)¦Calcined Magnesia (MgO)¦軽焼マグネシア Calcined Magnesia (MgO)
+消石灰/氫氧化鈣 Slaked Lime (Ca(OH)2)¦Slaked Lime (Ca(OH)2)¦消石灰 Slaked Lime (Ca(OH)2)
+煅燒氧化鋁 Calcined Alumina (Al2O3)¦Calcined Alumina (Al2O3)¦焼成アルミナ Calcined Alumina (Al2O3)
+碳酸鋰 Lithium Carbonate (Li2CO3)¦Lithium Carbonate (Li2CO3)¦炭酸リチウム Lithium Carbonate (Li2CO3)
+芒硝/硫酸鈉 Sodium Sulfate (Na2SO4)¦Sodium Sulfate (Na2SO4)¦芒硝 Sodium Sulfate (Na2SO4)
+重晶石/硫酸鋇 Barium Sulfate (BaSO4)¦Barium Sulfate (BaSO4)¦重晶石 Barium Sulfate (BaSO4)
+氫氧化鋁 Hydrated Alumina (Al(OH)3)¦Hydrated Alumina (Al(OH)3)¦水酸化アルミニウム Hydrated Alumina (Al(OH)3)
+碳酸鍶 Strontium Carbonate (SrCO3)¦Strontium Carbonate (SrCO3)¦炭酸ストロンチウム Strontium Carbonate (SrCO3)
+硝酸鍶 Strontium Nitrate (Sr(NO3)2)¦Strontium Nitrate (Sr(NO3)2)¦硝酸ストロンチウム Strontium Nitrate (Sr(NO3)2)
+五氧化二磷 Phosphorus Pentoxide (P2O5)¦Phosphorus Pentoxide (P2O5)¦五酸化二リン Phosphorus Pentoxide (P2O5)
+氫氧化鎂 Magnesium Hydroxide (Mg(OH)2)¦Magnesium Hydroxide (Mg(OH)2)¦水酸化マグネシウム Magnesium Hydroxide (Mg(OH)2)
+澄清劑三氧化二銻 Antimony Trioxide (Sb2O3)¦Fining agent: Antimony Trioxide (Sb2O3)¦清澄剤 三酸化二アンチモン Antimony Trioxide (Sb2O3)
+無水氧化硼 Anhydrous Boron Oxide (B2O3)¦Anhydrous Boron Oxide (B2O3)¦無水酸化ホウ素 Anhydrous Boron Oxide (B2O3)
+磷酸二氫銨 Ammonium Phosphate (NH4H2PO4)¦Ammonium Phosphate (NH4H2PO4)¦リン酸二水素アンモニウム Ammonium Phosphate (NH4H2PO4)
+四水硝酸鈣 Calcium Nitrate (Ca(NO3)2·4H2O)¦Calcium Nitrate (Ca(NO3)2·4H2O)¦硝酸カルシウム四水和物 Calcium Nitrate (Ca(NO3)2·4H2O)
+六水硝酸鎂 Magnesium Nitrate (Mg(NO3)2·6H2O)¦Magnesium Nitrate (Mg(NO3)2·6H2O)¦硝酸マグネシウム六水和物 Magnesium Nitrate (Mg(NO3)2·6H2O)
+白雲石 Dolomite (CaMg(CO3)2 · 聯立扣除 MgO+CaO)¦Dolomite (CaMg(CO3)2 · MgO+CaO deducted together)¦ドロマイト Dolomite (CaMg(CO3)2 · MgO+CaO を同時に差引)
+無水硼砂 Anhydrous Borax (Na2B4O7 · 聯立扣除 B2O3+Na2O)¦Anhydrous Borax (Na2B4O7 · B2O3+Na2O deducted together)¦無水ホウ砂 Anhydrous Borax (Na2B4O7 · B2O3+Na2O を同時に差引)
+磷酸鋁 Aluminum Phosphate (AlPO4 · 聯立扣除 Al2O3+P2O5)¦Aluminum Phosphate (AlPO4 · Al2O3+P2O5 deducted together)¦リン酸アルミニウム Aluminum Phosphate (AlPO4 · Al2O3+P2O5 を同時に差引)
+高嶺土 Kaolin (Al2O3·2SiO2·2H2O · 聯立扣除 Al2O3+2SiO2)¦Kaolin (Al2O3·2SiO2·2H2O · Al2O3+2SiO2 deducted together)¦カオリン Kaolin (Al2O3·2SiO2·2H2O · Al2O3+2SiO2 を同時に差引)
+鋰輝石 Spodumene (LiAlSi2O6 · 聯立扣除 Li2O+Al2O3+4SiO2)¦Spodumene (LiAlSi2O6 · Li2O+Al2O3+4SiO2 deducted together)¦リシア輝石 Spodumene (LiAlSi2O6 · Li2O+Al2O3+4SiO2 を同時に差引)
+偏磷酸鋁 Aluminum Metaphosphate (Al(PO3)3 · 聯立扣除 P2O5+Al2O3)¦Aluminum Metaphosphate (Al(PO3)3 · P2O5+Al2O3 deducted together)¦メタリン酸アルミニウム Aluminum Metaphosphate (Al(PO3)3 · P2O5+Al2O3 を同時に差引)
+✓ 複合原料：同時提供 Al2O3 + P2O5（自動聯立扣除磷源）¦✓ Compound material: supplies Al2O3 + P2O5 (phosphorus source deducted automatically)¦✓ 複合原料：Al2O3 + P2O5 を同時供給（リン原料を自動で差引）
+✓ 複合原料：同時提供 P2O5 + Al2O3（自動聯立扣除鋁源）¦✓ Compound material: supplies P2O5 + Al2O3 (aluminum source deducted automatically)¦✓ 複合原料：P2O5 + Al2O3 を同時供給（アルミ原料を自動で差引）
+✓ 複合原料：同時提供 B2O3 + Na2O（自動聯立扣除純鹼用量）¦✓ Compound material: supplies B2O3 + Na2O (soda ash deducted automatically)¦✓ 複合原料：B2O3 + Na2O を同時供給（ソーダ灰を自動で差引）
+✓ 複合原料：同時提供 Al2O3 + 2SiO2（自動聯立扣除石英砂用量）¦✓ Compound material: supplies Al2O3 + 2SiO2 (quartz sand deducted automatically)¦✓ 複合原料：Al2O3 + 2SiO2 を同時供給（珪砂を自動で差引）
+✓ 複合原料：1:1 莫耳比同時提供 CaO + MgO（自動聯立扣除剩餘鎂/鈣源）¦✓ Compound material: supplies CaO + MgO at 1:1 molar ratio (remaining Mg/Ca source deducted automatically)¦✓ 複合原料：CaO + MgO を 1:1 モル比で同時供給（残りの Mg/Ca 原料を自動で差引）
+✓ 複合原料：同時提供 Li2O + Al2O3 + 4SiO2（LAS 鋰鋁矽玻璃專用）¦✓ Compound material: supplies Li2O + Al2O3 + 4SiO2 (for LAS lithium aluminosilicate glass)¦✓ 複合原料：Li2O + Al2O3 + 4SiO2 を同時供給（LAS リチウムアルミノシリケート用）
+⛔ 配方需同時含 MgO 與 CaO 方可使用複合原料「白雲石 CaMg(CO3)2」¦⛔ The formula needs both MgO and CaO to use the compound material "Dolomite CaMg(CO3)2"¦⛔ 複合原料「ドロマイト CaMg(CO3)2」には MgO と CaO の両方が必要です
+⛔ 配方未設計 P2O5 (0%)，無法使用「磷酸鋁 AlPO4」（會帶入非預期 P2O5）¦⛔ No P2O5 (0%) in the formula; "AlPO4" cannot be used (it would add unwanted P2O5)¦⛔ 配合に P2O5 (0%) が無く「AlPO4」は使用できません（意図しない P2O5 が混入）
+⛔ 配方需同時含 Li2O、Al2O3 與 SiO2 方可使用「鋰輝石 LiAlSi2O6」¦⛔ The formula needs Li2O, Al2O3 and SiO2 to use "Spodumene LiAlSi2O6"¦⛔ 「リシア輝石 LiAlSi2O6」には Li2O、Al2O3、SiO2 が必要です
+⛔ 配方未設計 Na2O (0%)，無法使用「無水硼砂 Na2B4O7」（會帶入非預期 Na2O）¦⛔ No Na2O (0%) in the formula; "Na2B4O7" cannot be used (it would add unwanted Na2O)¦⛔ 配合に Na2O (0%) が無く「Na2B4O7」は使用できません（意図しない Na2O が混入）
+⛔ 配方需同時含 Al2O3 與 SiO2 方可使用「高嶺土 Kaolin (Al2O3·2SiO2·2H2O)」¦⛔ The formula needs both Al2O3 and SiO2 to use "Kaolin (Al2O3·2SiO2·2H2O)"¦⛔ 「カオリン Kaolin (Al2O3·2SiO2·2H2O)」には Al2O3 と SiO2 の両方が必要です
+實驗與基準配方寫入（僅儲存手動輸入之實測物性，寫入經 Engine 稽核且可撤銷）¦Experiment & reference formula entry (stores manually entered measured properties only; writes are audited by the Engine and can be undone)¦実験・基準配合の書込（手入力の実測物性のみ保存。書込はエンジンで監査され取り消せます）
+支援貼上請求項範圍與實施例行，或由 AI 透過 MCP / HTTP 呼叫 ingest_patent 自動寫入。¦Paste claim ranges and example lines, or let an AI call ingest_patent through MCP / HTTP.¦クレーム範囲と実施例の行を貼り付けるか、AI が MCP / HTTP で ingest_patent を呼び出して登録できます。
+實驗與基準配方寫入¦Experiment & reference formula entry¦実験・基準配合の書込
+並排比較配方¦Compare formulas side by side¦配合の並列比較
+基準：¦Basis: ¦基準：
+屆期:¦Expired:¦満了:
+模型：¦Model: ¦モデル：
+觀察:¦Watch:¦要観察:
+觀察=¦Watch=¦要観察=
+邊界:¦Borderline:¦境界:
+邊界=¦Borderline=¦境界=
+篩選：¦Filter: ¦絞り込み：
+範圍未解析:¦Scope unknown:¦範囲未解析:
+資料來源管理（成分資料庫・專利資料庫）¦Data sources (glass composition databases and patent databases)¦データソース管理（組成データベース・特許データベース）
+預設只啟用已驗證的內建資料。自行載入的檔案只做格式檢查（欄位對應、數值範圍），內容是否正確需由您確認；沒有聲明基準（mol% / wt%）的成分資料不會用於訓練。¦Only verified built-in data is active by default. A file you load is checked for format only (column mapping, value ranges); you must confirm that its content is correct. Composition data without a declared basis (mol% / wt%) is never used for training.¦既定で有効なのは検証済みの内蔵データのみです。読み込んだファイルは形式（列の対応・値の範囲）のみ検査され、内容の正否はご自身で確認してください。基準（mol% / wt%）が未宣言の組成データは学習に使われません。
+訓練預設來源：¦Default training sources: ¦既定の学習ソース：
+ ｜ 專利掃描：內建 ¦ | Patent scan: built-in ¦ ｜ 特許スキャン：内蔵
+、其他來源 ¦, other sources ¦、その他のソース
+、共掃描 ¦, scanned in total ¦、スキャン合計
+（無）¦(none)¦（なし）
+來源代號¦Source ID¦ソースID
+種類¦Type¦種別
+名稱¦Name¦名称
+狀態¦Status¦状態
+筆數¦Rows¦件数
+啟用中¦Active¦有効
+啟用¦Activate¦有効化
+停用¦Deactivate¦無効化
+詳情¦Details¦詳細
+移除¦Remove¦削除
+已驗證¦Verified¦検証済み
+自行入庫¦Ingested by you¦自己登録
+僅格式檢查¦Format checked only¦形式検査のみ
+專利庫¦Patent DB¦特許DB
+成分庫¦Glass DB¦組成DB
+資料來源¦Data sources¦データソース
+已登錄的資料來源¦Registered data sources¦登録済みデータソース
+來源詳情（格式檢查結果）¦Source details (format check result)¦ソース詳細（形式検査の結果）
+按列表中的「詳情」查看欄位對應、剔除的異常值與警告。¦Press "Details" in the list to see the column mapping, removed outliers and warnings.¦一覧の「詳細」で列の対応・除外した異常値・警告を確認できます。
+種類：¦Type: ¦種別：
+自動判斷¦Auto-detect¦自動判定
+檔內沒有基準欄時，成分單位：¦When the file has no basis column, composition unit: ¦ファイルに基準列がない場合の組成単位：
+不聲明（不用於訓練）¦Not declared (not used for training)¦宣言しない（学習に使わない）
+載入資料庫檔案 / 製作自己的資料庫¦Load a database file / make your own database¦データベースファイルの読込 / 独自データベースの作成
+成分庫：.csv / .tsv / .parquet（GEW 標準格式或完整 SciGlass 表）；專利庫：.json。載入後預設為停用，確認詳情後再啟用。¦Glass DB: .csv / .tsv / .parquet (GEW standard format or the full SciGlass table); patent DB: .json. A loaded source starts inactive; check the details, then activate it.¦組成DB：.csv / .tsv / .parquet（GEW標準形式または完全なSciGlass表）、特許DB：.json。読込後は無効で、詳細を確認してから有効にします。
+📂 載入¦📂 Load¦📂 読込
+欄位依序：來源代號（小寫英數與 - _）｜顯示名稱（可空）｜檔名（inbox 內）或完整路徑¦Fields in order: source ID (lower-case letters, digits, - _) | display name (optional) | file name (inside inbox) or full path¦入力順：ソースID（小文字英数と - _）｜表示名（空でも可）｜ファイル名（inbox内）またはフルパス
+製作自己的資料庫：¦Make your own database: ¦独自データベースの作成：
+產生成分庫範本 (.csv)¦Make glass DB template (.csv)¦組成DBテンプレート作成 (.csv)
+產生專利庫範本 (.json)¦Make patent DB template (.json)¦特許DBテンプレート作成 (.json)
+🧠 用啟用的成分庫訓練…¦🧠 Train on the active glass sources…¦🧠 有効な組成DBで学習…
+目前啟用的資料來源¦Currently active data sources¦現在有効なデータソース
+自訓模型（啟用的資料來源）¦Custom model (active data sources)¦独自モデル（有効なデータソース）
+格式：¦Format: ¦形式：
+ ｜ 基準：¦ | Basis: ¦ ｜ 基準：
+ ｜ 檔案：¦ | File: ¦ ｜ ファイル：
+基準說明：¦Basis note: ¦基準の説明：
+備註：¦Note: ¦備考：
+基準筆數：¦Rows by basis: ¦基準別件数：
+ ｜ 未聲明 ¦ | not declared ¦ ｜ 未宣言
+（未聲明者不會用於訓練）¦(rows without a declared basis are not used for training)¦（未宣言の行は学習に使われません）
+物性筆數：¦Rows per property: ¦物性別件数：
+（剔除異常值 ¦(outliers removed: ¦（除外した異常値
+專利：存入 ¦Patents: stored ¦特許：登録
+ ｜ 拒收 ¦ | rejected ¦ ｜ 受理せず
+ ｜ 無範圍(SCOPE UNKNOWN) ¦ | no scope (SCOPE UNKNOWN) ¦ ｜ 範囲なし(SCOPE UNKNOWN)
+  拒收：¦  rejected: ¦  受理せず：
+請填入「來源代號」與「檔案」（inbox 內的檔名，或完整路徑）¦Enter a source ID and a file (a file name inside inbox, or a full path)¦「ソースID」と「ファイル」（inbox内のファイル名またはフルパス）を入力してください
+（已複製到 inbox 資料夾）¦(copied into the inbox folder)¦（inbox フォルダにコピーしました）
+。僅做格式檢查，尚未啟用，請先看下方詳情。¦. Format check only, not active yet: read the details below first.¦。形式検査のみで未有効です。下の詳細を先に確認してください。
+載入失敗¦Load failed¦読込に失敗
+切換資料來源失敗¦Could not switch the data source¦データソースの切替に失敗
+移除失敗¦Remove failed¦削除に失敗
+產生範本失敗¦Could not make the template¦テンプレート作成に失敗
+此操作需要核准：請在上方按「核准」¦This needs approval: press "Approve" at the top¦この操作には承認が必要です：上部の「承認」を押してください
+（原始檔案未動，可重新載入）¦(the original file is untouched and can be loaded again)¦（元のファイルは変更されず、再読込できます）
+（填好後放在 inbox 資料夾，再按「載入」）¦(fill it in, keep it in the inbox folder, then press "Load")¦（記入後 inbox フォルダに置き、「読込」を押してください）
+已選擇「目前啟用的資料來源」作為訓練資料，請在此頁按「訓練新模型」¦"Currently active data sources" is selected as the training data: press "Train new model" on this page¦「現在有効なデータソース」を学習データに選びました。このページで「新モデルを学習」を押してください
+沒有啟用的成分來源，請先到「資料來源」頁啟用¦No glass source is active: activate one on the Data sources page first¦有効な組成ソースがありません。先に「データソース」ページで有効にしてください
+（含未驗證來源：¦(includes unverified sources: ¦（未検証ソースを含む：
+匯入外部訓練好的神經網路（gew_network_v1 .json）：匯入後不會自動啟用，也沒有經過 GEW 驗證，請在模型清單按「切換載入」並用自己的實測玻璃檢查。¦Import a neural network trained elsewhere (gew_network_v1 .json): it is not activated automatically and has not been validated by GEW; press "Load" in the model list to use it and check it against your own measured glasses.¦外部で学習したニューラルネットワークの取り込み（gew_network_v1 .json）：自動では有効にならず、GEWでも検証されていません。モデル一覧の「切替読込」で使い、ご自身の実測ガラスで確認してください。
+📥 匯入網路¦📥 Import network¦📥 ネットワークを取り込む
+產生網路權重範本 (.json)¦Make network weights template (.json)¦ネットワーク重みテンプレート作成 (.json)
+網路權重¦network weights¦ネットワーク重み
+請填入「模型代號」與「網路權重檔」（inbox 內的檔名，或完整路徑）¦Enter a model ID and a network weights file (a file name inside inbox, or a full path)¦「モデルID」と「ネットワーク重みファイル」（inbox内のファイル名またはフルパス）を入力してください
+。尚未啟用、未經 GEW 驗證：請在模型清單按「切換載入」使用，並用自己的實測玻璃檢查。¦. Not active and not validated by GEW: press "Load" in the model list to use it and check it against your own measured glasses.¦。未有効でGEWの検証もありません。モデル一覧の「切替読込」で使い、ご自身の実測ガラスで確認してください。
+匯入網路失敗¦Network import failed¦ネットワークの取り込みに失敗
+外部匯入網路 | 未經 GEW 驗證¦Imported network | not validated by GEW¦外部取り込みネットワーク | GEW未検証
+內建專利範例＋您自己的玻璃¦Built-in patent examples + your own glasses¦内蔵特許例＋ご自身のガラス
+內建專利請求項¦Built-in patent claim sets¦内蔵特許クレーム
+SciGlass 精選氧化物玻璃（內嵌子集）¦SciGlass curated oxide glasses (embedded subset)¦SciGlass厳選酸化物ガラス（内蔵サブセット）
+您入庫的專利（ingest_patent）¦Patents you ingested (ingest_patent)¦登録した特許（ingest_patent）
+範圍未解析¦Scope unknown¦範囲未解析
+屆期¦Expired¦満了
+高風險¦High risk¦高リスク
+觀察¦Watch¦要観察
+邊界¦Borderline¦境界
+多重規避¦Clear¦複数回避
+風險/邊界 (¦Risk/borderline (¦リスク/境界 (
+全部¦All¦すべて
+✓ 核准 #¦✓ Approve #¦✓ 承認 #
+✓ 核准¦✓ Approve¦✓ 承認
+✗ 駁回¦✗ Reject¦✗ 却下
+↩ 撤銷 (¦↩ Undo (¦↩ 元に戻す (
+↪ 重做 (¦↪ Redo (¦↪ やり直し (
+★ 目前配方¦★ Current formula¦★ 現在の配合
+★ 目前 (¦★ Current (¦★ 現在 (
+目前 mol%¦Current mol%¦現在 mol%
+目前使用中¦Active¦使用中
+● 目前使用中¦● Active¦● 使用中
+⚠ 未儲存：¦⚠ Not saved: ¦⚠ 未保存：
+匯出 CSV¦Export CSV¦CSV エクスポート
+尚無操作紀錄¦No operations recorded yet¦操作履歴はまだありません
+工業原料名稱¦Industrial raw material¦工業原料名
+已匯入資料集¦Imported dataset¦データセットを取り込みました
+已匯出報告：¦Report exported: ¦レポートをエクスポートしました：
+已匯出報告¦Report exported¦レポートをエクスポートしました
+匯出報告失敗:¦Report export failed:¦レポートのエクスポートに失敗:
+載入至工作台¦Load into workbench¦ワークベンチに読込
+選取之資料列¦Selected row¦選択した行
+%（即時重算）¦% (recalculated live)¦%（リアルタイム再計算）
+篇 + 自訂¦ + custom¦件 + カスタム
+CV 驗證精度¦Grouped-CV accuracy¦CV 検証精度
+NEAR 接近¦NEAR close¦NEAR 近接
+PASS 達標¦PASS target met¦PASS 目標達成
+mol% 莫耳¦mol% molar¦mol% モル
+wt% 重量¦wt% weight¦wt% 重量
+°C · 軟化¦°C · softening¦°C · 軟化
+切換模型失敗:¦Model switch failed:¦モデルの切替に失敗:
+前三大影響特徵¦Top 3 influencing features¦影響上位3特徴
+專利入庫失敗:¦Patent ingest failed:¦特許の登録に失敗:
+已切換模型：[¦Switched model: [¦モデルを切り替えました：[
+模型名稱與來源¦Model name & source¦モデル名とソース
+液相線 T_L¦Liquidus T_L¦液相線 T_L
+無可撤銷的操作¦Nothing to undo¦取り消せる操作はありません
+無可重做的操作¦Nothing to redo¦やり直せる操作はありません
+無氧化物規避項¦No oxide escapes¦酸化物による回避なし
+訓練模型失敗:¦Model training failed:¦モデルの訓練に失敗:
+訓練資料來源：¦Training data source: ¦訓練データソース：
+逆向設計完成（¦Inverse design done (¦逆設計完了（
+配方格式提示:¦Formula format hint:¦配合の書式ヒント:
+單專利 MAE=¦Single-patent MAE=¦単一特許 MAE=
+(mol%) 對¦(mol%) vs¦(mol%) 対
+(逆向優化候選)¦(inverse-design candidate)¦(逆最適化候補)
+GUI 刪除模型¦GUI deleted model¦GUI でモデルを削除
+天平稱重 (g)¦Balance weight (g)¦秤量 (g)
+已核准並執行 →¦Approved and executed →¦承認して実行 →
+目標玻璃液規模¦Melt scale¦ガラス融液規模
+1D 氧化物敏感度曲線¦1D oxide sensitivity curve¦1D 酸化物感度曲線
+2D 基準與候選散佈圖¦2D reference & candidate scatter¦2D 基準と候補の散布図
+Y 軸性質：¦Y-axis property: ¦Y 軸物性：
+氧化物¦Oxide¦酸化物
+目前 mol%¦Current mol%¦現在 mol%
+✓ 核准 #¦✓ Approve #¦✓ 承認 #
+已刪除專利¦Deleted patent¦特許を削除:
+🔄 更新 AGENTS.md / .mcp.json¦🔄 Update AGENTS.md / .mcp.json¦🔄 AGENTS.md / .mcp.json を更新
+載入資料表¦Load table¦テーブル読込
+
+筆)¦ rows)¦ 件)
+筆 (¦ rows (¦ 件 (
+篇）¦ patents)¦ 件）
+kg) · 氣體逸散：¦kg) · gas loss: ¦kg) · ガス逸散：
+kg 成品玻璃配料單 · 總生料：¦kg finished-glass batch sheet · total raw: ¦kg 製品ガラス配合表 · 総原料：
+AI 提案 #¦AI proposal #¦AI 提案 #
+| 專利¦| patents¦| 特許
+: 高風險=¦: high risk=¦: 高リスク=
+) 配方 [¦) formula [¦) 配合 [
+玻璃配方設計、物性預測與專利 FTO 工作台¦Glass Design, ML Property & Patent FTO Workbench¦ガラス配合設計・物性予測・特許 FTO ワークベンチ
+AI 微調 +2 GPa¦AI tune +2 GPa¦AI 微調整 +2 GPa
+儲存至資料庫¦Save to database¦データベースに保存
+匯出報告 (.md)¦Export report (.md)¦レポート出力 (.md)
+📄 匯出報告 (.md)¦📄 Export report (.md)¦📄 レポート出力 (.md)
+篩選最佳整數候選配方¦Find best integer candidates¦最適な整数候補を検索
+專利文字 / 請求項擷取與入庫¦Patent text / claim extraction & storage¦特許テキスト/クレーム抽出と登録
+活動配方即時摘要¦Live summary of the active formula¦アクティブ配合のリアルタイム要約
+同步 AI¦Sync AI¦AI を同期
+模型¦Model¦モデル
+核准¦Approve¦承認
+駁回¦Reject¦却下
+取消¦Cancel¦キャンセル
+撤銷¦Undo¦元に戻す
+重做¦Redo¦やり直し
+楊氏模數¦Young's modulus¦ヤング率
+應變點¦Strain point¦ひずみ点
+熱膨脹¦CTE¦熱膨張
+密度¦Density¦密度
+液相線¦Liquidus¦液相線
+軟化¦softening¦軟化
+成分¦Composition¦成分
+專利¦Patent¦特許
+專利範圍¦claim ranges¦クレーム範囲
+成分性質¦composition properties¦成分物性
+專利與模型¦Patents & models¦特許とモデル
+逆向設計¦Inverse design¦逆設計
+配方與預測¦Formula & prediction¦配合と予測
+視覺化探索¦Visualization¦可視化
+數據與比較¦Data & compare¦データと比較
+▶ 執行 SQL 查詢¦▶ Run SQL query¦▶ SQL クエリを実行
+執行 SQL 查詢¦Run SQL query¦SQL クエリを実行
+氧化鋁¦alumina¦アルミナ
+與¦ & ¦と

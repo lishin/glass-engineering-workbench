@@ -1,0 +1,7 @@
+/target
+*.duckdb
+*.duckdb.wal
+ai_bridge.json
+# real datasets are never committed; this repo ships synthetic test data only
+data/legacy/
+data/supplement/

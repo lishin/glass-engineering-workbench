@@ -1,0 +1,11 @@
+{
+  "title": "Synthetic Patent Glass Examples - Test Fixture",
+  "version": "test-1",
+  "row_count": 60,
+  "column_count": 43,
+  "license_note": "Synthetic test data generated for CI and demos. Values are randomly perturbed and do not describe real glasses or patents.",
+  "basis_counts": {
+    "mol%": 45,
+    "wt%": 15
+  }
+}

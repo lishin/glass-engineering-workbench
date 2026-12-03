@@ -1,0 +1,11 @@
+﻿property,unit,cv_valid,n_unique_compositions,n_patents,merged_duplicates,dropped_out_of_physical_range,r2_grouped_cv,r2_random_kfold,r2_inflation,mae,rmse,abs_err_q90,train_min,train_max,weights_gbdt_mlp_ridge,top_3_features
+strain_point_C,°C,True,95,14,0,0,0.524,0.6103,0.0863,14.596,18.202,29.013,641.0,752.0,0.43/0.10/0.47,"Al2O3_over_B2O3_mol(0.55), B2O3_mol(0.15), SiO2_mol(0.06)"
+anneal_point_C,°C,False,25,1,0,0,-0.1964,-0.1964,0.0,14.296,17.301,26.888,705.0,775.0,0.37/0.27/0.36,"Al2O3_mol(0.27), B2O3_mol(0.25), RO_total_mol(0.10)"
+softening_point_C,°C,False,25,1,0,0,-0.5092,-0.5092,0.0,18.663,22.86,38.46,943.0,1017.0,0.33/0.24/0.43,"B2O3_mol(0.15), SiO2_mol(0.15), CaO_mol(0.14)"
+youngs_modulus_GPa,GPa,True,65,14,0,0,0.4129,0.7596,0.3467,2.911,3.959,5.959,67.78,92.3,0.48/0.26/0.26,"B2O3_mol(0.56), Al2O3_over_B2O3_mol(0.13), SrO_mol(0.10)"
+specific_modulus_GPa_cm3_g,GPa·cm³/g,True,60,13,0,0,0.4142,0.3732,-0.041,0.891,1.111,1.644,27.97,34.63,0.61/0.13/0.26,"SrO_mol(0.26), MgO_over_RO_mol(0.16), Na2O_mol(0.11)"
+cte_10e7_per_C,×10⁻⁷/°C,True,155,20,0,0,0.9296,0.9627,0.0331,1.976,2.918,4.526,27.6,109.5,0.07/0.17/0.76,"Li2O_mol(0.31), excess_modifier_RO_R2O_minus_Al2O3_mol(0.24), network_former_sum_mol(0.11)"
+density_g_cm3,g/cm³,True,186,19,0,0,0.4435,0.6988,0.2553,0.059,0.093,0.11,2.251,3.065,0.42/0.32/0.26,"network_former_sum_mol(0.44), B2O3_mol(0.09), RO_total_mol(0.07)"
+liquidus_temp_C,°C,True,64,6,0,0,-0.1702,-0.3881,-0.2179,29.259,36.589,54.695,1034.0,1234.0,0.40/0.26/0.34,"Al2O3_mol(0.17), SiO2_mol(0.12), B2O3_mol(0.11)"
+liquidus_viscosity_log10_P,log10(P),True,55,4,0,0,-0.5126,-0.1228,0.3898,0.238,0.295,0.485,4.505,5.765,0.62/0.37/0.01,"CaO_mol(0.26), SrO_mol(0.13), network_former_sum_mol(0.09)"
+melting_temp_T200P_C,°C,True,35,3,0,0,-1.6732,-1.0515,0.6216,58.935,66.652,101.557,1547.0,1729.0,0.61/0.39/0.00,"MgO_mol(0.16), CaO_mol(0.13), SrO_mol(0.12)"
